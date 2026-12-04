@@ -88,6 +88,13 @@ export const topicSkips = new Set<string>([
  * Explicit category assignment for IAM service prefixes that are absent from AWS Overview or need a forced category.
  */
 export const serviceCategoryOverrides: Record<string, string> = {
+  'aws-catalog': 'analytics',
+  'backup-external': 'storage',
+  context: 'machine-learning-and-ai',
+  credentialbroker: 'security-identity-and-compliance',
+  'elasticfilesystem-endpoint': 'storage',
+  greenlight: 'security-identity-and-compliance',
+  's3files-endpoint': 'storage',
   a4b: 'business-applications',
   abuse: 'security-identity-and-compliance',
   'access-analyzer': 'security-identity-and-compliance',
