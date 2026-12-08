@@ -150,6 +150,7 @@ export const serviceCategoryOverrides: Record<string, string> = {
   cases: 'business-applications',
   'cleanrooms-ml': 'machine-learning-and-ai',
   clouddirectory: 'security-identity-and-compliance',
+  cloudextensions: 'management-and-governance',
   'cloudfront-keyvaluestore': 'networking-and-content-delivery',
   'cloudtrail-data': 'management-and-governance',
   codeconnections: 'developer-tools',

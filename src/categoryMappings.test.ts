@@ -2,6 +2,10 @@ import { describe, expect, it } from 'vitest'
 import { serviceCategoryOverrides } from './categoryMappings.js'
 
 describe('serviceCategoryOverrides', () => {
+  it('categorizes Cloud Extensions with Systems Manager', () => {
+    expect(serviceCategoryOverrides['cloudextensions']).toBe('management-and-governance')
+  })
+
   it('does not map the retired CodeStar service while retaining its distinct services', () => {
     //Given the current IAM service prefixes no longer include codestar
     //When checking the related category overrides
