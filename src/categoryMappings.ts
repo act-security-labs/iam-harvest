@@ -100,6 +100,7 @@ export const serviceCategoryOverrides: Record<string, string> = {
   'access-analyzer': 'security-identity-and-compliance',
   account: 'management-and-governance',
   'account-access': 'security-identity-and-compliance',
+  'account-resolution-center': 'management-and-governance',
   'acm-pca': 'security-identity-and-compliance',
   'aco-automation': 'compute',
   'action-recommendations': 'management-and-governance',

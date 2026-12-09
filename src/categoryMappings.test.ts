@@ -2,6 +2,10 @@ import { describe, expect, it } from 'vitest'
 import { serviceCategoryOverrides } from './categoryMappings.js'
 
 describe('serviceCategoryOverrides', () => {
+  it('categorizes Account Resolution Center with account management', () => {
+    expect(serviceCategoryOverrides['account-resolution-center']).toBe('management-and-governance')
+  })
+
   it('categorizes Cloud Extensions with Systems Manager', () => {
     expect(serviceCategoryOverrides['cloudextensions']).toBe('management-and-governance')
   })
