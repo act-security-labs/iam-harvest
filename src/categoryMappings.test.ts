@@ -2,6 +2,11 @@ import { describe, expect, it } from 'vitest'
 import { serviceCategoryOverrides } from './categoryMappings.js'
 
 describe('serviceCategoryOverrides', () => {
+  it('categorizes IAM CODA services with Glue', () => {
+    expect(serviceCategoryOverrides['coda']).toBe('analytics')
+    expect(serviceCategoryOverrides['coda-access']).toBe('analytics')
+  })
+
   it('categorizes Account Resolution Center with account management', () => {
     expect(serviceCategoryOverrides['account-resolution-center']).toBe('management-and-governance')
   })

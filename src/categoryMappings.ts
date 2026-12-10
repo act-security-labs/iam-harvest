@@ -90,6 +90,8 @@ export const topicSkips = new Set<string>([
 export const serviceCategoryOverrides: Record<string, string> = {
   'aws-catalog': 'analytics',
   'backup-external': 'storage',
+  coda: 'analytics',
+  'coda-access': 'analytics',
   context: 'machine-learning-and-ai',
   credentialbroker: 'security-identity-and-compliance',
   'elasticfilesystem-endpoint': 'storage',
