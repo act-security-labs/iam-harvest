@@ -126,6 +126,7 @@ export const serviceCategoryOverrides: Record<string, string> = {
   'application-transformation': 'migration-and-transfer',
   applicationinsights: 'management-and-governance',
   'appmesh-preview': 'networking-and-content-delivery',
+  appmonetization: 'cloud-financial-management',
   appstudio: 'business-applications',
   apptest: 'migration-and-transfer',
   'arc-region-switch': 'management-and-governance',
